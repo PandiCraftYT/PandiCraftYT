@@ -1,4 +1,4 @@
-# Hola, soy Carlos Nevarez 👋
+# Hola, Soy Carlos Nevarez 👋
 ### Desarrollador de Software | Egresado de la Facultad de Informática
 
 Soy un desarrollador apasionado por la creación de aplicaciones móviles nativas y sistemas backend. Me encanta resolver problemas complejos y transformar ideas en código funcional.
